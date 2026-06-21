@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanmani Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kanmani Karthikeyan</h1>
+    <p id="typing"></p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button onclick="darkMode()">Dark Mode</button>
+</header>
+
+<section id="home">
+    <h2>Welcome To My Portfolio</h2>
+
+    <img src="kanmani image.jpeg" alt="Profile">
+    <br><br>
+    <p>
+        I am a First Year Computer Science Engineering student
+        passionate about Web Development.
+    </p>
+    <br>
+    <h3>Current Date & Time</h3>
+    <p id="time"></p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+<p>
+Hello! My name is Kanmani Karthikeyan.
+I am a First Year Computer Science Engineering student at Thiagarajar College of Engineering.
+I am interested in web development and programming.
+Currently, I am learning HTML, CSS, JavaScript, and GitHub.
+My goal is to become a Full Stack Developer.
+</p>
+<br>
+
+<h3>Education</h3>
+<p>
+B.E. Computer Science Engineering (First Year)<br>
+Thiagarajar College of Engineering
+</p>
+<br>
+
+<h3>Skills</h3>
+<p>HTML, CSS, JavaScript, GitHub</p>
+<br>
+
+<h3>Interests</h3>
+<p>Web Development, Coding, Learning New Technologies</p>
+<br>
+
+<h3>Career Goal</h3>
+<p>To become a Full Stack Developer.</p>
+<br>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+       <div class="skill-card">HTML</div>
+       <div class="skill-card">CSS</div>
+       <div class="skill-card">JavaScript</div>
+       <div class="skill-card">GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Created using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Digital Clock</h3>
+        <p>Displays current date and time dynamically.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>To-Do List</h3>
+        <p>Task management application using JavaScript.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <input type="text"
+               placeholder="Enter Your Name"
+               required>
+
+        <input type="email"
+               placeholder="Enter Your Email"
+               required>
+
+        <textarea id="message"
+                  placeholder="Enter Your Message"
+                  rows="5"
+                  required></textarea>
+
+        <p>Character Count:
+            <span id="count">0</span>
+        </p>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+</section>
+
+<footer>
+    <p>Thank You for Visiting My Portfolio</p>
+</footer>
+
+<a href="#home" class="top-btn">⬆</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
